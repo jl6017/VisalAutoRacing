@@ -17,3 +17,4 @@ env/
 *~
 CarlaUE4/
 PythonAPI/carla/dist/*.egg
+carla/
